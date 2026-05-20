@@ -1,0 +1,40 @@
+[project]
+name = "antigravity-acp"
+version = "0.1.0"
+description = "ACP adapter for the Google Antigravity SDK"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+authors = [
+  { name = "Joshua" },
+]
+keywords = ["acp", "agent-client-protocol", "antigravity", "zed", "gemini"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+  "google-antigravity>=0.1.0",
+]
+
+[project.urls]
+Repository = "https://github.com/chicagobuss/antigravity-acp"
+Issues = "https://github.com/chicagobuss/antigravity-acp/issues"
+
+[project.scripts]
+antigravity-acp = "antigravity_acp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
